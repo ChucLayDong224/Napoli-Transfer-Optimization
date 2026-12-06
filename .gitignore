@@ -1,0 +1,88 @@
+# =========================
+# Python & Packaging
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# =========================
+# Secrets, API Keys & Env
+# =========================
+.env
+.env.*
+!.env.example
+kaggle.json
+*.key
+*.pem
+secrets/
+
+# =========================
+# Gurobi Licenses & Outputs
+# =========================
+gurobi.lic
+*.lic
+gurobi.log
+*.lp
+*.mps
+*.rlp
+*.ilp
+*.sol
+*.mst
+
+# =========================
+# Data Files (Raw, Interim & Large Archives)
+# Không upload dữ liệu gốc dung lượng lớn hoặc có giới hạn bản quyền
+# =========================
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/README.md
+
+data/interim/*
+!data/interim/.gitkeep
+
+*.zip
+*.tar.gz
+*.gz
+*.7z
+*.rar
+*.parquet
+*.pkl
+*.pickle
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# OS, Editor & Office Temp Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.vscode/
+.idea/
+*.swp
+*.swo

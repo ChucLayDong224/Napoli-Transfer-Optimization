@@ -1,0 +1,8 @@
+# Giai đoạn 2 - Thu thập & khảo sát dữ liệu
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+ipykernel>=6.29.0
+
+# Giai đoạn 6 - Mô hình hóa MILP (sẽ kiểm tra tương thích & cài đặt ở giai đoạn mô hình)
+# gurobipy
