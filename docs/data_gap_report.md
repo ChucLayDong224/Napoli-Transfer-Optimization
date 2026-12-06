@@ -97,3 +97,13 @@ Từ khảo sát thực tế (`src/build_current_squad.py`), trong dataset hiệ
 - **Cách xếp hạng để lấy đúng hạn mức từng ô (không chọn cảm tính và không nhìn trước kết quả hè 2024):**
   - Trong từng ô `(vị trí × phân tầng giá × nhóm giải)`, chọn theo tiêu chí khách quan tính hoàn toàn từ dữ liệu `<= 01/07/2024` (ví dụ ưu tiên cầu thủ có thời lượng thi đấu ổn định `minutes_2324` cao, đóng góp trực tiếp bàn thắng/kiến tạo phù hợp vị trí, và đảm bảo đủ đa dạng vai trò `sub_position` như CB/LB/RB, DM/CM/AM, CF/LW/RW).
   - *Lợi ích cho bài toán MILP:* Việc phân bổ đều cả 3 tầng giá (`5–15M`, `15–30M`, `30–50M`) giúp mô hình MILP có đầy đủ tổ hợp đánh đổi giữa **"giá trị/chi phí cao"** và **"chất lượng đỉnh cao"** dưới hai ràng buộc ngân sách 120M EUR & quỹ lương 75M EUR/năm.
+
+---
+
+## 4. Quyết định đã chốt (đóng khung Giai đoạn 2 nền tảng)
+1. **Bộ tiêu chí chọn 44 ứng viên mua (`transfer_targets.csv`):** Đã phê duyệt, rà soát và chạy bởi `src/select_transfer_targets.py` (100% dữ liệu `<= 01/07/2024`):
+   - `4 GK / 14 DEF / 14 MID / 12 FW`, Top 5 giải châu Âu, `league_minutes_2324 >= 900`, `5M–50M EUR` (định giá năm 2024), tuổi `19–30`.
+   - Loại cầu thủ vừa hoàn tất mua đứt / ký hợp đồng mới trong `01/05/2024 – 01/07/2024` (giữ cầu thủ hết hạn mượn trả về ngày `30/06/2024`) và loại cầu thủ chấn thương ACL đã xác nhận trước mốc (`Giorgio Scalvini`, `02/06/2024`).
+   - Xếp hạng sơ bộ bằng tỷ lệ số phút giải VĐQG, giới hạn tối đa `2` cầu thủ/CLB (`MAX_PER_CLUB = 2`), cân bằng vị trí chi tiết (`DEF: 5 CB / 5 LB / 4 RB`; `MID: 5 DM / 5 CM / 4 AM`; `FW: 4 CF / 4 LW / 4 RW`) và độ tuổi trẻ (`21/44` cầu thủ `<= 24` tuổi, tuổi TB `24.85`).
+2. **Đơn vị quỹ lương tối đa 75 triệu EUR/năm:** Chốt dùng **Gross (lương gộp trước thuế, EUR/năm)** để đồng bộ với Capology.
+3. **Quy tắc phí mua/bán cơ sở tại `01/07/2024`:** Chốt mức Baseline `expected_buy_fee_eur = 1.0 × MV` và `expected_sale_fee_eur = 1.0 × MV` (gắn nhãn `ASSUMPTION_MODEL_1.0x_MV`); các biên thương lượng (`0.90x–1.15x`) sẽ được kiểm định trong **Phân tích độ nhạy (Giai đoạn 7)**.

@@ -1,0 +1,72 @@
+﻿player_id,player_name,position_group,tm_sub_position,age_at_20240701,squad_pool,matches_2324,minutes_2324,goals_2324,assists_2324,yellow_cards_2324,red_cards_2324,goals_per90,assists_per90,ga_per90,cards_per90,xg_per90,xag_per90,npxg_per90,shots_on_target_per90,sca_per90,pass_completion_pct,progressive_passes_per90,progressive_carries_per90,key_passes_per90,tackles_won_per90,interceptions_per90,blocks_per90,clearances_per90,aerial_won_pct,gk_goals_against_per90,gk_save_pct,gk_clean_sheet_pct,gk_psxg_minus_ga_per90,low_minutes_flag,feature_data_status
+240414,Alex Meret,GK,Goalkeeper,27.28,CURRENT,39,3494,0,0,0,0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+421873,Elia Caprile,GK,Goalkeeper,22.85,CURRENT,24,2160,0,0,0,0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+250683,Nikita Contini,GK,Goalkeeper,28.11,CURRENT,1,16,0,0,0,0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,True,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+169880,Giovanni Di Lorenzo,DEF,Right-Back,30.91,CURRENT,47,4171,2,8,6,0,0.043,0.173,0.216,0.129,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+257732,Amir Rrahmani,DEF,Centre-Back,30.35,CURRENT,39,3335,4,0,7,0,0.108,0.0,0.108,0.189,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+376514,Mathías Olivera,DEF,Left-Back,26.67,CURRENT,29,1898,1,1,5,0,0.047,0.047,0.095,0.237,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+735568,Natan,DEF,Centre-Back,23.4,CURRENT,21,1496,0,1,4,0,0.0,0.06,0.06,0.241,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+367284,Leo Østigård,DEF,Centre-Back,24.59,CURRENT,32,1947,2,0,2,0,0.092,0.0,0.092,0.092,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+397225,Alessandro Zanoli,DEF,Right-Back,23.74,CURRENT,23,1062,0,2,4,0,0.0,0.169,0.169,0.339,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+87884,Mário Rui,DEF,Left-Back,33.1,CURRENT,28,1563,0,2,7,0,0.0,0.115,0.115,0.403,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+250153,Pasquale Mazzocchi,DEF,Right-Back,28.93,CURRENT,31,1872,0,2,4,1,0.0,0.096,0.096,0.24,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+121985,Juan Jesus,DEF,Centre-Back,33.06,CURRENT,31,2729,1,1,9,0,0.033,0.033,0.066,0.297,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+192735,Stanislav Lobotka,MID,Defensive Midfield,29.6,CURRENT,49,4191,0,1,4,0,0.0,0.021,0.021,0.086,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+354361,Frank Anguissa,MID,Central Midfield,28.62,CURRENT,41,3421,1,3,3,0,0.026,0.079,0.105,0.079,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+468066,Jens Cajuste,MID,Defensive Midfield,24.89,CURRENT,35,1408,0,2,9,0,0.0,0.128,0.128,0.575,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+377042,Michael Folorunsho,MID,Central Midfield,26.4,CURRENT,34,2794,5,1,5,0,0.161,0.032,0.193,0.161,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+358008,Gianluca Gaetano,MID,Defensive Midfield,24.16,CURRENT,24,1048,5,2,4,1,0.429,0.172,0.601,0.429,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+433584,Alessio Zerbin,MID,Right Midfield,25.33,CURRENT,22,897,2,1,3,0,0.201,0.1,0.301,0.301,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+401923,Victor Osimhen,FW,Centre-Forward,25.51,CURRENT,32,2476,17,4,7,0,0.618,0.145,0.763,0.254,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+502670,Khvicha Kvaratskhelia,FW,Left Winger,23.38,CURRENT,45,3594,11,9,8,0,0.275,0.225,0.501,0.2,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+405885,Giacomo Raspadori,FW,Second Striker,24.37,CURRENT,47,1900,6,3,1,0,0.284,0.142,0.426,0.047,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+513245,Jesper Lindstrøm,FW,Right Winger,24.34,CURRENT,32,759,0,1,2,0,0.0,0.119,0.119,0.237,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+165895,Matteo Politano,FW,Right Winger,30.91,CURRENT,48,3126,9,10,4,1,0.259,0.288,0.547,0.144,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+358032,Cyril Ngonge,FW,Right Winger,24.1,CURRENT,35,1841,7,3,6,0,0.342,0.147,0.489,0.293,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+282388,Giovanni Simeone,FW,Centre-Forward,28.99,CURRENT,37,1093,3,1,6,0,0.247,0.082,0.329,0.494,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+521407,Walid Cheddira,FW,Centre-Forward,26.44,CURRENT,39,2322,8,1,0,0,0.31,0.039,0.349,0.0,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+707295,Giuseppe Ambrosino,FW,Centre-Forward,20.81,CURRENT,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,True,MISSING_SERIE_B_NEEDS_FBREF
+465955,Marcin Bulka,GK,Goalkeeper,24.74,TARGET,34,3060,0,0,2,0,0.0,0.0,0.0,0.059,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+301238,Michele Di Gregorio,GK,Goalkeeper,26.93,TARGET,34,2964,0,0,0,0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+526845,Noah Atubolu,GK,Goalkeeper,22.1,TARGET,45,4080,0,0,0,0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+238537,Wladimiro Falcone,GK,Goalkeeper,29.22,TARGET,39,3510,0,1,0,0,0.0,0.026,0.026,0.0,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+484547,Jeremie Frimpong,DEF,Right-Back,23.56,TARGET,47,3364,14,12,7,0,0.375,0.321,0.696,0.187,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+193082,Alejandro Grimaldo,DEF,Left-Back,28.78,TARGET,51,4077,12,20,3,0,0.265,0.442,0.706,0.066,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+386446,Alessandro Buongiorno,DEF,Centre-Back,25.07,TARGET,31,2740,3,1,7,0,0.099,0.033,0.131,0.23,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+502821,Riccardo Calafiori,DEF,Left-Back,22.12,TARGET,34,2537,2,5,6,0,0.071,0.177,0.248,0.213,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+256448,Gianluca Mancini,DEF,Centre-Back,28.21,TARGET,49,4049,7,1,12,1,0.156,0.022,0.178,0.289,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+823486,Michael Kayode,DEF,Right-Back,19.98,TARGET,31,2489,1,2,2,0,0.036,0.072,0.108,0.072,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+525299,Miguel Gutiérrez,DEF,Left-Back,22.93,TARGET,40,3378,2,9,4,0,0.053,0.24,0.293,0.107,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+202591,Benjamin Henrichs,DEF,Right-Back,27.35,TARGET,42,3289,1,8,7,0,0.027,0.219,0.246,0.192,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+193004,Waldemar Anton,DEF,Centre-Back,27.95,TARGET,37,3248,1,4,8,0,0.028,0.111,0.139,0.222,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+805908,Bradley Locko,DEF,Left-Back,22.15,TARGET,33,2961,0,3,5,0,0.0,0.091,0.091,0.152,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+541231,Sepp van den Berg,DEF,Centre-Back,22.53,TARGET,35,2880,3,0,10,0,0.094,0.0,0.094,0.312,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+461833,Caleb Okoli,DEF,Centre-Back,22.97,TARGET,37,3215,0,1,9,0,0.0,0.028,0.028,0.252,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+569387,Valentin Gendrey,DEF,Right-Back,24.03,TARGET,38,3141,2,3,5,0,0.057,0.086,0.143,0.143,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+357796,Domagoj Bradarić,DEF,Left-Back,24.56,TARGET,37,2976,0,3,6,0,0.0,0.091,0.091,0.181,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+569366,Enzo Millot,MID,Attacking Midfield,21.96,TARGET,35,2492,6,11,5,0,0.217,0.397,0.614,0.181,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+351816,Ismaël Bennacer,MID,Defensive Midfield,26.58,TARGET,25,1335,2,2,2,0,0.135,0.135,0.27,0.135,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+181579,James Ward-Prowse,MID,Central Midfield,29.66,TARGET,49,3995,7,11,5,0,0.158,0.248,0.406,0.113,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+460939,Tijjani Reijnders,MID,Central Midfield,25.92,TARGET,50,3871,4,4,9,0,0.093,0.093,0.186,0.209,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+392770,Angel Gomes,MID,Attacking Midfield,23.83,TARGET,33,2795,0,8,5,0,0.0,0.258,0.258,0.161,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+328480,Pepelu,MID,Defensive Midfield,25.89,TARGET,39,3495,8,1,5,0,0.206,0.026,0.232,0.129,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+199248,Bryan Cristante,MID,Defensive Midfield,29.33,TARGET,52,4540,4,5,13,0,0.079,0.099,0.178,0.258,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+834764,Javi Guerra,MID,Central Midfield,21.14,TARGET,40,2734,4,1,3,1,0.132,0.033,0.165,0.132,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+528833,Lazar Samardžić,MID,Attacking Midfield,22.35,TARGET,34,2382,6,2,3,0,0.227,0.076,0.302,0.113,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+205938,Mario Pašalić,MID,Central Midfield,29.39,TARGET,50,2729,8,7,3,0,0.264,0.231,0.495,0.099,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+624037,Joris Chotard,MID,Defensive Midfield,22.77,TARGET,31,2593,0,3,5,0,0.0,0.104,0.104,0.174,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+324795,Mahdi Camara,MID,Central Midfield,26.0,TARGET,32,2038,7,4,7,0,0.309,0.177,0.486,0.309,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+876298,Matteo Prati,MID,Defensive Midfield,20.51,TARGET,26,1973,1,1,4,0,0.046,0.046,0.091,0.182,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+540333,Tomas Suslov,MID,Attacking Midfield,22.07,TARGET,33,2164,3,5,7,0,0.125,0.208,0.333,0.291,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+314875,Jarrod Bowen,FW,Right Winger,27.53,TARGET,42,3662,18,10,4,0,0.442,0.246,0.688,0.098,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+435648,Joshua Zirkzee,FW,Centre-Forward,23.11,TARGET,37,2942,12,7,8,0,0.367,0.214,0.581,0.245,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+743591,Savinho,FW,Left Winger,20.22,TARGET,41,3253,11,10,6,0,0.304,0.277,0.581,0.166,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+341092,Federico Chiesa,FW,Right Winger,26.68,TARGET,37,2512,10,3,1,0,0.358,0.107,0.466,0.036,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+668951,Matías Soulé,FW,Right Winger,21.21,TARGET,39,3263,11,3,5,0,0.303,0.083,0.386,0.138,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+283735,Mattia Zaccagni,FW,Left Winger,29.04,TARGET,36,2519,7,2,9,0,0.25,0.071,0.322,0.322,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+165793,Takumi Minamino,FW,Left Winger,29.46,TARGET,30,2127,9,6,4,0,0.381,0.254,0.635,0.169,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+538964,Thijs Dallinga,FW,Centre-Forward,23.91,TARGET,42,3263,18,5,6,0,0.496,0.138,0.634,0.165,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+246963,Carlton Morris,FW,Centre-Forward,28.54,TARGET,42,3214,11,5,4,0,0.308,0.14,0.448,0.112,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+574385,Mohamed Daramy,FW,Left Winger,22.48,TARGET,25,1656,4,5,0,0,0.217,0.272,0.489,0.0,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+666547,Zito Luvumbo,FW,Right Winger,22.31,TARGET,32,2099,4,7,5,0,0.172,0.3,0.472,0.214,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV
+347253,Dany Mota,FW,Centre-Forward,26.17,TARGET,35,2148,4,5,3,0,0.168,0.209,0.377,0.126,,,,,,,,,,,,,,,,,,,False,BASE_TM_ACTUAL_NEEDS_FBREF_ADV

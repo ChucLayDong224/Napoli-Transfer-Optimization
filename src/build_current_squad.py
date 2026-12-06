@@ -126,12 +126,18 @@ def main() -> int:
         "STALE_TM_DATASET_NEEDS_UPDATE",
     )
 
-    # Các trường tài chính/hợp đồng CHƯA có trong dataset chính -> để trống (NaN), KHÔNG bịa số liệu
+    # Các trường tài chính/hợp đồng:
+    # - Lương & hạn hợp đồng tại 01/07/2024: chưa có từ Capology/Transfermarkt -> để trống (NaN)
+    # - Phí bán cơ sở (Baseline đã chốt): 1.0 x market_value_eur_20240701 (gắn nhãn ASSUMPTION)
     merged["contract_expiry_at_20240701"] = np.nan
     merged["annual_wage_gross_eur"] = np.nan
     merged["wage_data_status"] = "MISSING_NEEDS_CAPOLOGY"
-    merged["expected_sale_fee_eur"] = np.nan
-    merged["sale_fee_data_status"] = "MISSING_PENDING_VALUATION_RULE"
+    merged["expected_sale_fee_eur"] = merged["mv_eur_le_20240701"].astype(float)
+    merged["sale_fee_data_status"] = np.where(
+        merged["mv_date_le_20240701"] >= "2024-01-01",
+        "ASSUMPTION_MODEL_1.0x_MV",
+        "ASSUMPTION_MODEL_1.0x_STALE_MV_NEEDS_UPDATE",
+    )
 
     current_squad_cols = [
         "player_id",
