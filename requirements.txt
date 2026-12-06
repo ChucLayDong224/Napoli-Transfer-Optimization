@@ -5,5 +5,5 @@ openpyxl>=3.1.0
 ipykernel>=6.29.0
 rdata>=0.11.0
 
-# Giai đoạn 6 - Mô hình hóa MILP (sẽ kiểm tra tương thích & cài đặt ở giai đoạn mô hình)
-# gurobipy
+# Giai đoạn 6 - Mô hình hóa & giải MILP
+gurobipy>=12.0.0

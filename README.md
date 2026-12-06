@@ -1,60 +1,86 @@
 # Napoli Transfer Optimization (Summer 2024)
 
-Dự án xây dựng mô hình tối ưu hóa chiến lược chuyển nhượng cầu thủ bằng **Mixed-Integer Linear Programming (MILP)** cho **SSC Napoli** trong kỳ chuyển nhượng **mùa hè 2024** (mốc ra quyết định giả định: `01/07/2024`, dựa trên dữ liệu chuyên môn mùa `2023–2024`).
+Dự án xây dựng mô hình tối ưu hóa chiến lược chuyển nhượng cầu thủ bằng **Quy hoạch tuyến tính nguyên hỗn hợp (MILP / 0-1 ILP)** cho **SSC Napoli** trong kỳ chuyển nhượng **mùa hè 2024** (mốc ra quyết định giả định: `01/07/2024`, dựa trên dữ liệu chuyên môn mùa `2023–2024`).
 
-> **Tài liệu phạm vi dự án:** Xem chi tiết tại [Project_Brief_Napoli_Transfer_Optimization.md](Project_Brief_Napoli_Transfer_Optimization.md).
+> **Tài liệu phạm vi dự án:** [docs/Project_Brief_Napoli_Transfer_Optimization.md](docs/Project_Brief_Napoli_Transfer_Optimization.md)
 
-## Mục tiêu & Phạm vi chính
-- **Câu lạc bộ:** SSC Napoli (Serie A, Italy)
-- **Mùa dữ liệu chuyên môn:** 2023–2024
-- **Kỳ chuyển nhượng mô phỏng:** Hè 2024 (mốc `01/07/2024`, không sử dụng thông tin sau mốc này để giả lập quyết định)
-- **Đóng góp trọng tâm:** Mô hình hóa tách biệt đồng thời **ngân sách chuyển nhượng** (giả định 120 triệu EUR) và **quỹ lương hằng năm** (giả định tối đa 75 triệu EUR/năm)
-- **Quy mô đội hình cuối kỳ:** 23–25 cầu thủ theo cơ cấu vị trí GK / DEF / MID / FW
-- **Công cụ dự kiến:** Python, Pandas, Gurobi
+## Tóm tắt kết quả chính (Gurobi 14.0 – `MIPGap = 0.00%`)
+
+| Chỉ tiêu | Hiện tại (27 người) | Mô hình 1 – Cơ sở (`Base MILP`) | Mô hình 2 – Thực tế (`≤ 8` tân binh) |
+|---|---:|---:|---:|
+| Quy mô (`23–25`) | 27 | **25** | **25** |
+| Cơ cấu `GK / DEF / MID / FW` | `3 / 9 / 6 / 9` | `3 / 9 / 9 / 4` | `3 / 8 / 9 / 5` |
+| Giữ / Bán / Mua | `27 / 0 / 0` | `7 / 20 / 18` | **`17 / 10 / 8`** |
+| **Tổng điểm chuyên môn ($Z^*$)** | `1,239.16` | **`2,040.58`** | **`1,821.37`** |
+| **Điểm trung bình / cầu thủ** | `45.89` | **`81.62`** | **`72.85`** |
+| **Chi ròng chuyển nhượng** (≤ 120M€) | `0.00` | **`103.80`** | **`109.80`** |
+| **Quỹ lương Gross** (≤ 75M€/năm) | `69.24` | **`61.14`** | **`67.52`** |
+| Cầu thủ trẻ U24 (≥ 6) / Tuổi TB (≤ 26.5) | `5` / `26.70` | `8` / `26.21` | `6` / `26.24` |
+
+*(Xem chi tiết danh sách MUA / BÁN / GIỮ và 6 thí nghiệm phân tích độ nhạy tại [results/final_results_report.md](results/final_results_report.md).)*
 
 ## Cấu trúc thư mục
 
 ```text
 Napoli-Transfer-Optimization/
-├── Project_Brief_Napoli_Transfer_Optimization.md   # Hồ sơ phạm vi & giả định dự án
-├── Project_Brief_Napoli_Transfer_Optimization.docx # Bản Word để đọc & lưu trữ
-├── README.md                                       # Tài liệu hướng dẫn dự án
-├── requirements.txt                                # Danh sách thư viện Python
-├── .gitignore                                      # Quy tắc loại trừ file khỏi Git
+├── README.md                                        # Hướng dẫn tổng quan & cách chạy dự án
+├── requirements.txt                                 # Danh sách thư viện Python
+├── .gitignore                                       # Loại trừ .venv/, data/raw/, license Gurobi
+│
+├── docs/                                            # Tài liệu dự án, dữ liệu & mô hình toán
+│   ├── Project_Brief_Napoli_Transfer_Optimization.md
+│   ├── data_report.md                               # Tổng hợp GĐ 1–3 (schema, kiểm chứng 27 Napoli, data gap, cleaning 12/12)
+│   ├── data_sources.csv                             # Sổ đăng ký nguồn dữ liệu & mức độ tin cậy
+│   └── milp_model_and_scoring.md                    # Tổng hợp GĐ 4–5 (công thức chấm điểm & đặc tả MILP)
+│
 ├── data/
-│   ├── raw/          # Dữ liệu gốc tải về (KHÔNG chỉnh sửa, KHÔNG commit lên Git)
-│   ├── interim/      # Dữ liệu trung gian trong quá trình kiểm chứng & xử lý (KHÔNG commit)
-│   └── processed/    # Bảng dữ liệu chuẩn hóa cuối cùng phục vụ mô hình
-├── docs/             # Từ điển dữ liệu, báo cáo thiếu hụt dữ liệu, tài liệu phân tích
-├── notebooks/        # Notebook khám phá dữ liệu & kiểm thử
-└── src/              # Mã nguồn Python theo từng giai đoạn
+│   ├── raw/                                         # [KHÔNG PUSH] Dữ liệu gốc Transfermarkt CSV & FBref Big 5 RDS
+│   ├── external/                                    # Dữ liệu bổ sung nguồn ngoài
+│   │   └── capology_wages_2023_2024.csv             # Lương Gross mùa 2023–2024 cho 71 cầu thủ (Capology/FBref)
+│   └── processed/                                   # 4 bảng dữ liệu chuẩn hóa cốt lõi
+│       ├── current_squad.csv                        # 27 cầu thủ Napoli đã xác minh tại 01/07/2024
+│       ├── transfer_targets.csv                     # 44 ứng viên chuyển nhượng (Top 5 châu Âu, <= 01/07/2024)
+│       ├── players_master_clean.csv                 # Bảng sạch hợp nhất 71 cầu thủ × 62 cột (12/12 PASS)
+│       └── players_scored.csv                       # Bảng đã chấm điểm Score 0–100 (71 cầu thủ × 72 cột)
+│
+├── src/                                             # Mã nguồn Python chia 4 phân hệ rõ ràng
+│   ├── data/
+│   │   ├── download_data.py                         # Tải dữ liệu gốc Transfermarkt & FBref -> data/raw/
+│   │   └── prepare_dataset.py                       # Pipeline GĐ 2–3: lọc mốc 01/07/2024, ghép lương/FBref, làm sạch
+│   ├── features/
+│   │   └── score_players.py                         # GĐ 4: Chấm điểm theo 7 vai trò + Min-Max [0, 100]
+│   ├── optimization/
+│   │   └── solve_milp.py                            # GĐ 6: Mô hình & bộ giải Gurobi (Base + Realistic MILP)
+│   └── evaluation/
+│       └── run_experiments.py                       # GĐ 7: 6 thí nghiệm thực nghiệm & phân tích độ nhạy
+│
+├── results/                                         # Kết quả chạy mô hình & thực nghiệm (GĐ 6–7)
+│   ├── final_results_report.md                      # Báo cáo đầy đủ nghiệm tối ưu & 6 thí nghiệm độ nhạy
+│   ├── solution_base_milp.csv                       # Quyết định KEEP/SELL/BUY Mô hình 1 (Cơ sở)
+│   ├── solution_realistic_milp.csv                  # Quyết định KEEP/SELL/BUY Mô hình 2 (Thực tế <= 8 mua)
+│   └── sensitivity_results.xlsx                     # File Excel tổng hợp 5 bảng độ nhạy (Exp1..Exp5)
+│
+└── notebooks/                                       # Không gian cho Jupyter Notebook phân tích bổ sung
 ```
 
-## Thiết lập môi trường Python
+## Hướng dẫn cài đặt & chạy lại toàn bộ dự án
 
-Khuyến nghị sử dụng môi trường ảo `.venv` riêng cho dự án (Windows PowerShell):
+Mở terminal (Windows PowerShell) tại thư mục gốc của dự án:
 
 ```powershell
-# 1. Tạo môi trường ảo (chỉ cần chạy 1 lần)
+# 1. Tạo và kích hoạt môi trường ảo
 python -m venv .venv
-
-# 2. Kích hoạt môi trường ảo
 .\.venv\Scripts\Activate.ps1
-
-# 3. Cài đặt thư viện theo requirements.txt
 pip install -r requirements.txt
+
+# 2. Tải dữ liệu gốc (~350 MB) vào data/raw/ (chỉ cần chạy lần đầu)
+python src/data/download_data.py
+
+# 3. Chạy trọn bộ pipeline từ dữ liệu thô -> chấm điểm -> giải Gurobi -> độ nhạy
+python src/data/prepare_dataset.py
+python src/features/score_players.py
+python src/optimization/solve_milp.py
+python src/evaluation/run_experiments.py
 ```
 
-## Quy tắc quản lý dữ liệu & Git
-- **Không sửa trực tiếp file trong `data/raw/`**: Mọi bước làm sạch và chuẩn hóa phải được thực hiện bằng code Python và xuất ra `data/interim/` hoặc `data/processed/`.
-- **Không commit dữ liệu thô, dữ liệu lớn, API key, `.env` hay file license Gurobi (`gurobi.lic`)**: Các tệp này đã được chặn trong `.gitignore`.
-- **Phân biệt rõ dữ liệu thực tế, ước tính và giả định**: Mọi nguồn dữ liệu và mức độ tin cậy sẽ được ghi chép tại thư mục `docs/`.
-
-## Lộ trình thực hiện
-1. Xác định bài toán, phạm vi và kiểm chứng danh sách sơ bộ 27 cầu thủ tại `01/07/2024`
-2. Thu thập dữ liệu & khảo sát schema (`data/raw/`)
-3. Làm sạch và chuẩn hóa dữ liệu (`data/processed/`)
-4. Xây dựng hệ thống chỉ số đánh giá chuyên môn (`Score`) theo vị trí
-5. Mô hình hóa bài toán MILP
-6. Lập trình & giải tối ưu bằng Python / Gurobi
-7. Thực nghiệm, phân tích độ nhạy và viết báo cáo
+> **Lưu ý về Gurobi:** Bài toán có `98` biến nhị phân và `41–42` ràng buộc tuyến tính nên chạy mượt ngay bằng giấy phép miễn phí đi kèm gói `gurobipy` (hỗ trợ tối đa `2,000` biến × `2,000` ràng buộc) mà không cần cấu hình file `gurobi.lic`.

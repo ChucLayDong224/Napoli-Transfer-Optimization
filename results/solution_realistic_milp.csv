@@ -1,0 +1,36 @@
+﻿player_id,player_name,squad_pool,decision,position_group,tm_sub_position,club_at_20240701_name,age_at_20240701,is_u24,transfer_fee_m_eur,annual_wage_m_eur,score_final,data_quality_flag
+421873,Elia Caprile,CURRENT,KEEP,GK,Goalkeeper,SSC Napoli,22.85,True,6.0,0.64,59.36,CLEAN
+257732,Amir Rrahmani,CURRENT,KEEP,DEF,Centre-Back,SSC Napoli,30.35,False,15.0,3.21,38.15,CLEAN
+169880,Giovanni Di Lorenzo,CURRENT,KEEP,DEF,Right-Back,SSC Napoli,30.91,False,15.0,5.56,74.12,CLEAN
+376514,Mathías Olivera,CURRENT,KEEP,DEF,Left-Back,SSC Napoli,26.67,False,15.0,2.56,84.32,CLEAN
+367284,Leo Østigård,CURRENT,KEEP,DEF,Centre-Back,SSC Napoli,24.59,False,8.0,1.54,42.28,CLEAN
+397225,Alessandro Zanoli,CURRENT,KEEP,DEF,Right-Back,SSC Napoli,23.74,True,5.0,0.74,34.25,CLEAN
+87884,Mário Rui,CURRENT,KEEP,DEF,Left-Back,SSC Napoli,33.1,False,3.5,3.33,86.81,CLEAN
+192735,Stanislav Lobotka,CURRENT,KEEP,MID,Defensive Midfield,SSC Napoli,29.6,False,28.0,3.59,64.03,CLEAN
+354361,Frank Anguissa,CURRENT,KEEP,MID,Central Midfield,SSC Napoli,28.62,False,27.0,3.46,76.1,CLEAN
+468066,Jens Cajuste,CURRENT,KEEP,MID,Defensive Midfield,SSC Napoli,24.89,False,10.0,1.54,67.98,CLEAN
+358008,Gianluca Gaetano,CURRENT,KEEP,MID,Defensive Midfield,SSC Napoli,24.16,False,6.0,0.19,55.5,CLEAN
+433584,Alessio Zerbin,CURRENT,KEEP,MID,Right Midfield,SSC Napoli,25.33,False,4.0,0.33,43.96,CLEAN
+401923,Victor Osimhen,CURRENT,KEEP,FW,Centre-Forward,SSC Napoli,25.51,False,100.0,12.82,98.2,CLEAN
+502670,Khvicha Kvaratskhelia,CURRENT,KEEP,FW,Left Winger,SSC Napoli,23.38,True,80.0,1.54,100.0,CLEAN
+405885,Giacomo Raspadori,CURRENT,KEEP,FW,Second Striker,SSC Napoli,24.37,False,25.0,4.63,37.3,CLEAN
+165895,Matteo Politano,CURRENT,KEEP,FW,Right Winger,SSC Napoli,30.91,False,13.0,4.07,61.45,CLEAN
+282388,Giovanni Simeone,CURRENT,KEEP,FW,Centre-Forward,SSC Napoli,28.99,False,10.0,3.33,44.77,CLEAN
+240414,Alex Meret,CURRENT,SELL,GK,Goalkeeper,SSC Napoli,27.28,False,12.0,2.78,15.17,CLEAN
+250683,Nikita Contini,CURRENT,SELL,GK,Goalkeeper,SSC Napoli,28.11,False,0.4,0.56,16.39,LOW_MINUTES_LT450
+735568,Natan,CURRENT,SELL,DEF,Centre-Back,SSC Napoli,23.4,True,12.0,3.33,22.91,CLEAN
+250153,Pasquale Mazzocchi,CURRENT,SELL,DEF,Right-Back,SSC Napoli,28.93,False,3.0,1.85,18.11,CLEAN
+121985,Juan Jesus,CURRENT,SELL,DEF,Centre-Back,SSC Napoli,33.06,False,2.5,1.85,19.75,CLEAN
+377042,Michael Folorunsho,CURRENT,SELL,MID,Central Midfield,SSC Napoli,26.4,False,8.5,0.74,0.0,CLEAN
+513245,Jesper Lindstrøm,CURRENT,SELL,FW,Right Winger,SSC Napoli,24.34,False,22.0,2.95,3.19,CLEAN
+358032,Cyril Ngonge,CURRENT,SELL,FW,Right Winger,SSC Napoli,24.1,False,12.0,1.54,30.93,CLEAN
+521407,Walid Cheddira,CURRENT,SELL,FW,Centre-Forward,SSC Napoli,26.44,False,6.0,0.28,31.26,CLEAN
+707295,Giuseppe Ambrosino,CURRENT,SELL,FW,Centre-Forward,SSC Napoli,20.81,True,1.8,0.28,12.87,SERIE_B_BASE_ONLY; UNVERIFIED_WAGE; STALE_MV_2023
+465955,Marcin Bulka,TARGET,BUY,GK,Goalkeeper,OGC Nice,24.74,False,20.0,0.36,86.97,CLEAN
+301238,Michele Di Gregorio,TARGET,BUY,GK,Goalkeeper,AC Monza,26.93,False,18.0,0.83,100.0,CLEAN
+386446,Alessandro Buongiorno,TARGET,BUY,DEF,Centre-Back,Torino FC,25.07,False,35.0,1.4,100.0,CLEAN
+541231,Sepp van den Berg,TARGET,BUY,DEF,Centre-Back,Liverpool FC,22.53,True,12.0,0.54,80.38,CLEAN
+351816,Ismaël Bennacer,TARGET,BUY,MID,Defensive Midfield,AC Milan,26.58,False,30.0,7.4,99.09,CLEAN
+460939,Tijjani Reijnders,TARGET,BUY,MID,Central Midfield,AC Milan,25.92,False,30.0,2.69,96.6,CLEAN
+392770,Angel Gomes,TARGET,BUY,MID,Attacking Midfield,LOSC Lille,23.83,True,25.0,0.71,89.75,CLEAN
+528833,Lazar Samardžić,TARGET,BUY,MID,Attacking Midfield,Udinese Calcio,22.35,True,20.0,0.51,100.0,CLEAN

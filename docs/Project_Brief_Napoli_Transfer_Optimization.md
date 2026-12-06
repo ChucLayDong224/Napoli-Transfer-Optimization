@@ -146,31 +146,13 @@ tế/ước tính/giả định của từng trường. Không được tự t�
 
 # 8. Trạng thái công việc
 
-| **Giai đoạn**                    | **Trạng thái**             | **Công việc**                                                                                                      |
-|----------------------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------|
-| 1\. Xác định bài toán và phạm vi | Đã thống nhất phần lớn     | Chốt Napoli, mùa 2023–24, hè 2024, mốc 01/07/2024, 27 cầu thủ sơ bộ, ngân sách và quỹ lương, quy mô đội hình.      |
-| 1\. Kiểm chứng danh sách         | Còn thực hiện              | Kiểm tra hợp đồng, quyền sở hữu, cho mượn và vị trí chính của 27 cầu thủ tại 01/07/2024.                           |
-| 2\. Thu thập dữ liệu             | Chưa triển khai chính thức | Kiểm tra dataset; tạo bảng 27 cầu thủ; lấy thống kê 2023–24; bổ sung phí chuyển nhượng, lương; tạo 30–50 mục tiêu. |
-| 3\. Làm sạch dữ liệu             | Chưa thực hiện             | Xử lý thiếu, trùng, chuẩn hóa ID, vị trí, đơn vị và thời gian.                                                     |
-| 4\. Đánh giá cầu thủ             | Chưa thực hiện             | Chọn chỉ số và xây dựng Score theo vị trí.                                                                         |
-| 5\. Mô hình hóa MILP             | Chưa thực hiện             | Chốt tập hợp, tham số, biến, hàm mục tiêu, ràng buộc.                                                              |
-| 6\. Lập trình và giải            | Chưa thực hiện             | Triển khai Python/Pandas/Gurobi và kiểm tra nghiệm.                                                                |
-| 7\. Thực nghiệm và báo cáo       | Chưa thực hiện             | Baseline, phân tích độ nhạy, đánh giá và viết báo cáo.                                                             |
-
-# 9. Nguyên tắc làm việc với AI hỗ trợ lập trình
-
-- Đi từng giai đoạn; không nhảy vào Gurobi khi dữ liệu chưa được kiểm
-  tra.
-
-- Kiểm tra workspace và dữ liệu hiện có trước khi tạo hoặc sửa file;
-  không xóa/ghi đè tùy tiện.
-
-- Phân biệt dữ liệu thật, dữ liệu ước tính và giả định.
-
-- Giải thích ý nghĩa nghiệp vụ và toán học trước khi viết code.
-
-- Không tự ý đổi CLB, mùa giải, mốc thời gian, ngân sách, quỹ lương hoặc
-  phạm vi đã chốt.
-
-- Nếu phát hiện mâu thuẫn hoặc dữ liệu không đủ, báo cáo rõ và đề xuất
-  phương án thay vì tự suy diễn.
+| **Giai đoạn**                    | **Trạng thái**        | **Công việc**                                                                                                                               |
+|----------------------------------|-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| 1\. Xác định bài toán và phạm vi | Đã hoàn thành         | Chốt Napoli, mùa 2023–24, hè 2024, mốc 01/07/2024, 27 cầu thủ sơ bộ, ngân sách 120M EUR, quỹ lương 75M EUR/năm (Gross), quy mô 23–25 người. |
+| 1\. Kiểm chứng danh sách         | Đã hoàn thành         | Xác minh 27/27 cầu thủ thuộc sở hữu Napoli tại 01/07/2024; chốt chuẩn vị trí Transfermarkt (`docs/data_report.md`).                         |
+| 2\. Thu thập dữ liệu             | Đã hoàn thành         | Tải Transfermarkt + FBref Big 5 2023–24; chọn 44 ứng viên mua cân bằng; bổ sung lương Gross Capology 71/71 cầu thủ (`docs/data_sources.csv`). |
+| 3\. Làm sạch dữ liệu             | Đã hoàn thành         | Chuẩn hóa tên CLB, đơn vị triệu EUR, biến hỗ trợ và vượt qua 12/12 kiểm định tự động (`data/processed/players_master_clean.csv`).           |
+| 4\. Đánh giá cầu thủ             | Đã hoàn thành         | Chấm điểm `Score` thang 0–100 theo 7 vai trò chi tiết + Min-Max + co giãn mẫu nhỏ (`data/processed/players_scored.csv`).                    |
+| 5\. Mô hình hóa MILP             | Đã hoàn thành         | Đặc tả mô hình 0-1 ILP (98 biến nhị phân): Mô hình 1 Cơ sở (`R1–R7`) & Mô hình 2 Thực tế (`+ R8 <= 8` mua) (`docs/milp_model_and_scoring.md`). |
+| 6\. Lập trình và giải            | Đã hoàn thành         | Triển khai Python/Pandas/Gurobi 14.0 (`src/optimization/solve_milp.py`); cả 2 mô hình đạt `OPTIMAL` (`MIPGap = 0%`).                        |
+| 7\. Thực nghiệm và báo cáo       | Đã hoàn thành kỹ thuật | Hoàn tất 6 thí nghiệm độ nhạy & stress-test (`results/final_results_report.md`, `results/sensitivity_results.xlsx`); sẵn sàng viết báo cáo cuối. |
