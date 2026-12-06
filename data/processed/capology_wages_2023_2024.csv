@@ -1,0 +1,72 @@
+player_id,player_name,squad_pool,club_2324_wage_context,annual_wage_gross_eur,wage_data_status,source_reference,retrieved_date,notes
+240414,Alex Meret,CURRENT,SSC Napoli,2780000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 53462/wk)
+421873,Elia Caprile,CURRENT,FC Empoli / SSC Napoli,640000,ESTIMATED_CAPOLOGY,Capology/SalaryLeaks 2023-2024,2026-12-06,Loan at Empoli 2023-24
+250683,Nikita Contini,CURRENT,SSC Napoli,560000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 10769/wk)
+169880,Giovanni Di Lorenzo,CURRENT,SSC Napoli,5560000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 106923/wk)
+257732,Amir Rrahmani,CURRENT,SSC Napoli,3210000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 61731/wk)
+376514,Mathías Olivera,CURRENT,SSC Napoli,2560000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 49231/wk)
+735568,Natan,CURRENT,SSC Napoli,3330000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 64038/wk)
+367284,Leo Østigård,CURRENT,SSC Napoli,1540000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 29615/wk)
+397225,Alessandro Zanoli,CURRENT,SSC Napoli / Salernitana,740000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Loan at Salernitana H2 2023-24
+87884,Mário Rui,CURRENT,SSC Napoli,3330000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 64038/wk)
+250153,Pasquale Mazzocchi,CURRENT,SSC Napoli,1850000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Joined Napoli Jan 2024 (approx 35577/wk)
+121985,Juan Jesus,CURRENT,SSC Napoli,1850000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 35577/wk)
+192735,Stanislav Lobotka,CURRENT,SSC Napoli,3590000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 69038/wk)
+354361,Frank Anguissa,CURRENT,SSC Napoli,3460000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 66538/wk)
+468066,Jens Cajuste,CURRENT,SSC Napoli,1540000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 29615/wk)
+377042,Michael Folorunsho,CURRENT,Hellas Verona / SSC Napoli,740000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Loan at Hellas Verona 2023-24
+358008,Gianluca Gaetano,CURRENT,SSC Napoli / Cagliari,190000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 3654/wk)
+433584,Alessio Zerbin,CURRENT,SSC Napoli / AC Monza,330000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Napoli 2023-24 contract baseline
+401923,Victor Osimhen,CURRENT,SSC Napoli,12820000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Highest earner at Napoli (approx 246538/wk)
+502670,Khvicha Kvaratskhelia,CURRENT,SSC Napoli,1540000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Pre-renewal 2023-24 contract (approx 29615/wk)
+405885,Giacomo Raspadori,CURRENT,SSC Napoli,4630000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 89038/wk)
+513245,Jesper Lindstrøm,CURRENT,SSC Napoli,2950000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 56731/wk)
+165895,Matteo Politano,CURRENT,SSC Napoli,4070000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 78269/wk)
+358032,Cyril Ngonge,CURRENT,SSC Napoli,1540000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Joined Napoli Jan 2024 (approx 29615/wk)
+282388,Giovanni Simeone,CURRENT,SSC Napoli,3330000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 64038/wk)
+521407,Walid Cheddira,CURRENT,Frosinone / SSC Napoli,280000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Loan at Frosinone 2023-24
+707295,Giuseppe Ambrosino,CURRENT,SSC Napoli / US Catanzaro,280000,ESTIMATED_CAPOLOGY_UNVERIFIED,SalaryLeaks/Capology 2023-2024,2026-12-06,Napoli parent contract during Catanzaro loan (base est.)
+465955,Marcin Bulka,TARGET,OGC Nice,360000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Converted from ~$389596 USD est.
+301238,Michele Di Gregorio,TARGET,AC Monza,830000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,2023-24 Monza salary before summer 2024 move
+526845,Noah Atubolu,TARGET,SC Freiburg,750000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR 2023-24
+238537,Wladimiro Falcone,TARGET,US Lecce,1110000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR 2023-24
+484547,Jeremie Frimpong,TARGET,Bayer 04 Leverkusen,4000000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 76923/wk)
+193082,Alejandro Grimaldo,TARGET,Bayer 04 Leverkusen,7100000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 137885/wk)
+386446,Alessandro Buongiorno,TARGET,Torino FC,1400000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,2023-24 Torino salary before summer 2024
+502821,Riccardo Calafiori,TARGET,Bologna FC 1909,740000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,2023-24 Bologna salary before summer 2024
+256448,Gianluca Mancini,TARGET,AS Roma,6480000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 124615/wk)
+823486,Michael Kayode,TARGET,ACF Fiorentina,1850000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 35577/wk)
+525299,Miguel Gutiérrez,TARGET,Girona FC,330000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 6346/wk)
+202591,Benjamin Henrichs,TARGET,RB Leipzig,3800000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 73077/wk)
+193004,Waldemar Anton,TARGET,VfB Stuttgart,750000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 14423/wk)
+805908,Bradley Locko,TARGET,Stade Brestois 29,500000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 9615/wk)
+541231,Sepp van den Berg,TARGET,FSV Mainz 05 / Liverpool,540000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 10385/wk)
+461833,Caleb Okoli,TARGET,Frosinone / Atalanta BC,650000,ESTIMATED_CAPOLOGY,Capology/SalaryLeaks 2023-2024,2026-12-06,Loan at Frosinone 2023-24
+569387,Valentin Gendrey,TARGET,US Lecce,640000,ESTIMATED_CAPOLOGY,Capology/SalaryLeaks 2023-2024,2026-12-06,Gross annual EUR (approx 12300/wk)
+357796,Domagoj Bradarić,TARGET,US Salernitana 1919,436800,ESTIMATED_CAPOLOGY,SalarySport/Capology 2023-2024,2026-12-06,Gross annual EUR (8400/wk)
+569366,Enzo Millot,TARGET,VfB Stuttgart,1900000,ESTIMATED_CAPOLOGY,Capology/SalaryLeaks 2023-2024,2026-12-06,Gross annual EUR 2023-24
+351816,Ismaël Bennacer,TARGET,AC Milan,7400000,ESTIMATED_CAPOLOGY,Capology/Calcio e Finanza 2023-2024,2026-12-06,Gross annual EUR (~4.0M net)
+181579,James Ward-Prowse,TARGET,West Ham United,7078444,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Converted from £5980000/yr via FBref EUR rate
+460939,Tijjani Reijnders,TARGET,AC Milan,2690000,ESTIMATED_CAPOLOGY,Capology/Calcio e Finanza 2023-2024,2026-12-06,Gross annual EUR (~1.7M net)
+392770,Angel Gomes,TARGET,LOSC Lille,710000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 13654/wk)
+328480,Pepelu,TARGET,Valencia CF,1670000,ESTIMATED_CAPOLOGY_UNVERIFIED,FBref/Capology 2023-2024,2026-12-06,Unverified Capology est. (approx 32115/wk)
+199248,Bryan Cristante,TARGET,AS Roma,5100000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 99808/wk)
+834764,Javi Guerra,TARGET,Valencia CF,400000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 7692/wk)
+528833,Lazar Samardžić,TARGET,Udinese Calcio,510000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 9808/wk)
+205938,Mario Pašalić,TARGET,Atalanta BC,1800000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 35577/wk)
+624037,Joris Chotard,TARGET,Montpellier HSC,300000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 5769/wk)
+324795,Mahdi Camara,TARGET,Stade Brestois 29,300000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 5769/wk)
+876298,Matteo Prati,TARGET,Cagliari Calcio,440000,ESTIMATED_CAPOLOGY_UNVERIFIED,FBref/Capology 2023-2024,2026-12-06,Unverified Capology est.
+540333,Tomas Suslov,TARGET,Hellas Verona,510000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 9808/wk)
+314875,Jarrod Bowen,TARGET,West Ham United,9100000,ESTIMATED_CAPOLOGY,Capology/SalaryLeaks 2023-2024,2026-12-06,Converted from £7.8M/yr after Oct 2023 renewal
+435648,Joshua Zirkzee,TARGET,Bologna FC 1909,1100000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,2023-24 Bologna salary before summer 2024
+743591,Savinho,TARGET,Girona FC / Troyes,1000000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 20000/wk)
+341092,Federico Chiesa,TARGET,Juventus FC,9200000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,Gross annual EUR (approx 178077/wk)
+668951,Matías Soulé,TARGET,Frosinone / Juventus,560000,ESTIMATED_CAPOLOGY,Capology/AiScore 2023-2024,2026-12-06,2023-24 contract baseline before summer 2024
+283735,Mattia Zaccagni,TARGET,SS Lazio,3500000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR 2023-24
+165793,Takumi Minamino,TARGET,AS Monaco,3458000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 66346/wk)
+538964,Thijs Dallinga,TARGET,FC Toulouse,120000,ESTIMATED_CAPOLOGY_UNVERIFIED,FBref/Capology 2023-2024,2026-12-06,Unverified Capology est. (2308/wk - flag low outlier)
+246963,Carlton Morris,TARGET,Luton Town,615517,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Converted from £520000/yr via FBref EUR rate
+574385,Mohamed Daramy,TARGET,Stade Reims,1500000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 28846/wk)
+666547,Zito Luvumbo,TARGET,Cagliari Calcio,1110000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 21346/wk)
+347253,Dany Mota,TARGET,AC Monza,1110000,ESTIMATED_CAPOLOGY,FBref/Capology 2023-2024,2026-12-06,Gross annual EUR (approx 21346/wk)
